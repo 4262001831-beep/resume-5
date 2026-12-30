@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hubungi | RESUME</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-dot"></span><span>RESUME</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="menu-btn">Menu</label>
+      <nav class="nav-links site-nav">
+        <a href="index.html">Utama</a>
+        <a href="education.html">Pendidikan</a>
+        <a href="skills.html">Kemahiran</a>
+        <a href="projects.html">Projek</a>
+        <a href="student_life.html">Kehidupan Pelajar</a>
+        <a href="contact.html" class="active" aria-current="page">Hubungi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Hubungi</h2>
+    <form class="form-grid card" action="mailto:4262001831@student.unisel.edu.my" method="post" enctype="text/plain">
+      <div>
+        <label for="nama">Nama</label>
+        <input id="nama" name="Nama" type="text" placeholder="Nama anda" required />
+      </div>
+      <div>
+        <label for="emel">Emel</label>
+        <input id="emel" name="Emel" type="email" placeholder="4262001831@student.unisel.edu.my" required />
+      </div>
+      <div>
+        <label for="mesej">Mesej</label>
+        <textarea id="mesej" name="Mesej" rows="5" placeholder="Tulis mesej anda..." required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">Buka Aplikasi Emel</button>
+    </form>
+  </main>
+
+  <footer>
+    <div class="container">&copy; 2026 Luqman Arief. Dibina dengan HTML &amp; CSS.</div>
+  </footer>
+</body>
+</html>
